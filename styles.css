@@ -1,11 +1,19 @@
 /* ベース */
+:root {
+  --base-green: #2f7d32;
+  --base-green-dark: #1b5e20;
+  --base-green-light: #edf7ef;
+  --base-green-section: #dcefdc;
+  --header-gold: #d4af37;
+}
+
 body {
   font-family: sans-serif;
   margin: 0;
   padding: 0;
   line-height: 1.6;
   color: #333;
-  background-color:#ffeddb;
+  background-color: var(--base-green-light);
 }
 
 p {
@@ -13,10 +21,10 @@ p {
 }
 
 header {
-  background: #F25F00;
+  background: var(--base-green);
   padding: 40px 20px;
   text-align: center;
-  color: #fff;
+  color: var(--header-gold);
 }
 
 header h1 {
@@ -31,7 +39,7 @@ header h1 {
   left: 0;
   width: 100%;
   height: 100%;
-  background: #ff6600;
+  background: var(--base-green);
   text-align: center;
   color: #fff;
   z-index: 9999;
@@ -99,7 +107,7 @@ header h1 {
 
 /* ▼ 施術の流れ */
 .Treatment-plan{
-  background-color:#ffe0c1;
+  background-color: var(--base-green-section);
   padding-top: 20px;
   padding-bottom: 20px;
 }
@@ -166,7 +174,7 @@ header h1 {
 .map {
   padding: 40px 20px;
   margin: auto;
-  background-color: #ffe0c1;
+  background-color: var(--base-green-section);
 }
 
 .map iframe {
@@ -192,7 +200,7 @@ header h1 {
 
 /* ▼ フォトスライダー */
 .photo-slider {
-  background-color: #ffe0c1;
+  background-color: var(--base-green-section);
   padding-top: 20px;
   padding-bottom: 40px;
   margin-left: auto;
@@ -294,8 +302,8 @@ header h1 {
   display: inline-block;
   padding: 20px 0px;
   background: #fff;
-  color: #ff6600;
-  border: 2px solid #ff6600;
+  color: var(--base-green);
+  border: 2px solid var(--base-green);
   border-radius: 8px;
   text-align: center;
   text-decoration: none;
@@ -306,7 +314,7 @@ header h1 {
 }
 
 .tel:hover {
-  background: #ff6600;
+  background: var(--base-green-dark);
   color: #fff;
 }
 
@@ -360,7 +368,7 @@ header h1 {
 
 /* ヘッダー行 */
 .timetable th {
-  background: #ff6600;
+  background: var(--base-green);
   color: #fff;
   font-weight: bold;
 }
@@ -368,7 +376,7 @@ header h1 {
 /* 受付時間列 */
 .timetable td:first-child {
   font-weight: bold;
-  background: #fff5eb;
+  background: var(--base-green-light);
 }
 
 /* 日・祝を少し目立たせる */
@@ -446,10 +454,10 @@ footer {
   }
 
   header {
-    background: #ff6600;
+    background: var(--base-green);
     padding: 10px 20px;
     text-align: center;
-    color: #fff;
+    color: var(--header-gold);
   }
 
   header img {
@@ -512,7 +520,7 @@ footer {
 
   .plan-sentence h3 {
     font-size: 1.2rem;
-    color: #ff6600;
+    color: var(--base-green);
   }
 
   /* 院長プロフィール */
@@ -580,7 +588,7 @@ footer {
   .accordion-btn{
     width: 18%;
     height: 60px;
-    background-color: #ffeddb;
+    background-color: var(--base-green-light);
     background-size: cover;
     margin-bottom: 15px;
   }
